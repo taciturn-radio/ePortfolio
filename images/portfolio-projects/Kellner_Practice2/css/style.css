@@ -1,0 +1,126 @@
+/* Basic styling */
+    body, html {
+      font-family: 'Times New Roman', Times, serif;
+      color: ghostwhite;
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background-color: #000000;
+    }
+    header, nav, main, footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    header {
+      background-image: url('../images/banner.jpg');
+      background-size: cover;
+      background-position: center;
+      color: ghostwhite;
+      padding: 1em;
+      text-align: center;
+    }
+    nav {
+      background-color: darkgreen;
+      width: 100%;
+      flex-direction: row;
+      justify-content: center;
+    }
+    nav a {
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+    }
+    main {
+      padding: 20px;
+      text-align: center;
+    }
+    h2 {
+      text-decoration: underline;
+    }
+
+
+.podcast-link {
+    display: inline-block;
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.2s ease;
+}
+
+.podcast-link:hover {
+    background-color: rgb(49, 94, 49);
+}
+
+.podcast-link:focus-visible {
+    outline: 3px solid #86b7e7;
+    outline-offset: 3px;
+}
+   
+    #podcast {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row;
+    }
+    #podcast img {
+      width: 200px;
+      margin-right: 20px;
+    }
+    #podcast div {
+      padding: 0 20px;
+      width: 30%;
+    }
+    #podcast p {
+      text-align: center;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+ #character {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    #character p {
+      text-align: center;
+      margin: 0;
+      line-height: 1.6;
+    }
+    #character div {
+      padding: 0 20px;
+      width: 60%;
+    }
+
+ #backstory {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row-reverse;
+    }
+    #backstory img {
+      width: 200px;
+      margin-left: 20px;
+    }
+    #backstory div {
+      padding: 0 20px;
+      width: 30%;
+    }
+    #backstory p {
+      text-align: center;
+      margin: 0px;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: darkgreen;
+      color: white;
+      padding: 1em;
+      width: 100%;
+      text-align: center;
+    }

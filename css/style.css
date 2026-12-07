@@ -1,0 +1,183 @@
+/* Basic styling */
+    body, html {
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background-color: darkslategray;
+    }
+     header, nav, main, footer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+     header {
+        background-image: url(../images/banner.jpeg);
+        background-size: cover;
+        background-position: center;
+        color: ghostwhite;
+        padding: 1em;
+        text-align: center;
+    }
+     nav {
+      background-color: darkseagreen;
+      width: 100%;
+      float: left;
+      flex-direction: row;
+      justify-content: center;
+    }
+    nav a {
+        padding: 14px 20px;
+        color: ghostwhite;
+        text-decoration: none;
+    }
+    main {
+        padding: 20px;
+        text-align: center;
+
+    }
+    h2 {
+        color: ghostwhite;
+        text-decoration: underline;
+    }
+    h3 {
+        padding-bottom: 30px;
+    }
+    h4 {
+        color: ghostwhite;
+        text-decoration: underline;
+    }
+    p {
+        color: ghostwhite;
+    }
+    .page-link {
+    display: inline-block;
+    background-color: darkseagreen;
+    color: ghostwhite;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.2s ease;
+    }
+    .page-link:hover {
+        background-color: rgb(94, 122, 94);
+    }
+    .page-link:focus-visible {
+    outline: 3px solid #86b7e7;
+    outline-offset: 3px;
+    }
+    .portfolio-link {
+        display: inline-flex;
+        background-color: darkseagreen;
+        color: ghostwhite;
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        margin-top: 15px;
+        margin-bottom: 30px;
+        transition: background-color 0.2s ease;
+    }
+    .portfolio-link:hover {
+        background-color: rgb(94, 122, 94);
+    }
+    .portfolio-link:focus-visible {
+        outline: 3px solid #86b7e7;
+        outline-offset: 3px;
+    }
+
+        #index {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+        }
+        #index img {
+            width: 200px;
+            margin-right: 20px
+        }
+        #index p {
+            text-align: center;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        #bio-background {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+        }
+        #bio-background img {
+            width: 200px;
+            margin-right: 20px;
+        }
+        #bio-background p {
+            text-align: center;
+            margin: 0;
+            line-height: 1.6;
+        }
+        #bio-education {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row-reverse;
+        }
+        #bio-education img {
+            width: 200px;
+            margin-left: 20 px;
+        }
+        #bio-education p {
+            text-align: center;
+            margin: 0;
+            line-height: 1.6;
+        }
+        #bio-goals {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+        }
+        #bio-goals img {
+            width: 200px;
+            margin-right: 20px;
+        }
+        #bio-goals p {
+            text-align: center;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        #portfolio {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+        }
+        #portfolio h4 {
+            text-align: center;
+            margin: 0;
+            line-height: 1.6;
+        }
+        #portfolio p {
+            text-align: center;
+            margin: 0;
+            line-height: 1.6;
+        }
+        #portfolio link {
+            display: flex;
+            flex-direction: row-reverse;
+        }
+
+    .footer {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        background-color: darkseagreen;
+        color:ghostwhite;
+        text-align: center;
+    }
